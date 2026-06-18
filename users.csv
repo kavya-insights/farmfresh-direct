@@ -1,0 +1,5 @@
+user_id,password,role
+owner,admin,owner
+c101,pass101,customer
+c102,pass102,customer
+c103,pass103,customer

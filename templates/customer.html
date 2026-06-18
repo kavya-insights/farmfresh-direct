@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FarmFresh Store</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<header>🌱 FarmFresh Direct Store</header>
+
+<a href="/cart">🛒 Go to Cart</a>
+
+<div class="container">
+
+    {% for p in products %}
+    <div class="card">
+        <h3>{{ p.product }}</h3>
+        <p>Category: {{ p.category }}</p>
+        <p>Price: ₹{{ p.price }}</p>
+
+        <form method="POST" action="/add_to_cart">
+            <input type="hidden" name="product" value="{{ p.product }}">
+            <input type="hidden" name="price" value="{{ p.price }}">
+            <button type="submit">Add to Cart</button>
+        </form>
+    </div>
+    
+    {% endfor %}
+
+</div>
+<a href="/logout">
+    <button style="background:red;color:white;padding:8px;border:none;border-radius:5px;">
+        Logout
+    </button>
+</a>
+</body>
+</html>

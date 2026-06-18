@@ -1,0 +1,11 @@
+order_id,product,category,quantity,price,customer_id,date
+1,Tomato,Vegetable,2,20,101,2026-06-01
+2,Banana,Fruit,5,40,102,2026-06-01
+3,Apple,Fruit,3,120,103,2026-06-02
+4,Potato,Vegetable,4,25,101,2026-06-02
+5,Milk,Dairy,2,60,104,2026-06-03
+6,Banana,Fruit,6,40,102,2026-06-03
+7,Tomato,Vegetable,1,20,105,2026-06-03
+8,Apple,Fruit,2,120,103,2026-06-04
+9,Carrot,Vegetable,3,30,106,2026-06-04
+10,Milk,Dairy,1,60,104,2026-06-04

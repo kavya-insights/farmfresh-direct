@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cart</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<header>🛒 Your Cart</header>
+
+<div class="cart-box">
+
+    {% for item in cart %}
+        <p>
+            {{ item.product }} -
+            Qty: {{ item.quantity }} -
+            ₹{{ item.price * item.quantity }}
+        </p>
+    {% endfor %}
+
+    <h3>Total:
+        ₹{{ cart | sum(attribute='price') }}
+    </h3>
+
+    <a href="/place_order">
+        <button>Place Order</button>
+    </a>
+
+</div>
+
+</body>
+</html>
